@@ -1,0 +1,15 @@
+.DS_Store
+apps/api/uploads/*
+
+# 构建产物与本地产物
+node_modules/
+dist/
+.vite/
+*.log
+
+# 个人面试复习材料（不进公开仓库）
+面经-GCFeed.md
+导学-GCFeed.md
+docs/面试问答表.xlsx
+docs/resume-highlights.md
+docs/interview-questions.md
